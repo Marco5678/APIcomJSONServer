@@ -1,0 +1,40 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "categoria": "Romance",
+      "ano": 1899
+    },
+    {
+      "id": "2",
+      "titulo": "O Cortiço",
+      "autor": "Aluísio Azevedo",
+      "categoria": "Naturalismo",
+      "ano": 1890
+    },
+    {
+      "id": "3",
+      "titulo": "Capitães da Areia",
+      "autor": "Jorge Amado",
+      "categoria": "Ficção social",
+      "ano": 1937
+    },
+    {
+      "título": "sad",
+      "autor": "asdas",
+      "categoria": "asda",
+      "ano": 1,
+      "id": "1hxlJejNk_8"
+    },
+    {
+      "titulo": "222",
+      "autor": "33",
+      "categoria": "22",
+      "ano": 2,
+      "id": "8qksMtV915Q"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
